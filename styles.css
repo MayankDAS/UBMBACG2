@@ -482,3 +482,5 @@ a.is-ph { outline: 2px dashed #FFD84D; outline-offset: 3px; }
 .logo-wall .client-logo { flex: 0 0 calc((100% - 12px) / 2); }
 @media (min-width: 700px) { .logo-wall .client-logo { flex-basis: calc((100% - 24px) / 3); } }
 @media (min-width: 1000px) { .logo-wall .client-logo { flex-basis: calc((100% - 60px) / 6); min-height: 130px; } }
+.rfp-status a { color: inherit; font-weight: 600; text-decoration: underline; }
+.rfp-copy { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
